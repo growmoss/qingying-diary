@@ -7,6 +7,8 @@
 [![Android](https://img.shields.io/badge/Android-6.0%2B-blue)](#构建安装包)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
+![轻盈日记界面预览](docs/preview.png)
+
 ## 功能
 
 - **目标计划**：填写性别、年龄、身高、当前/目标体重、达成日期与活动水平，按 Mifflin–St Jeor
