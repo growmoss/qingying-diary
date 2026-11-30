@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta http-equiv="Cache-Control" content="no-cache" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' kfc.com.hk kfchk.com js.appboycdn.com firebasestorage.googleapis.com; font-src * data:; style-src * 'unsafe-inline' 'unsafe-eval' 'unsafe-hashes'; img-src * data: 'unsafe-eval';script-src 'self' 'unsafe-inline' 'unsafe-hashes' 'unsafe-eval' js.appboycdn.com; script-src-elem * 'unsafe-inline';frame-src *; connect-src *" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta charset="UTF-8" />
+    <meta name="title" content="KFC 肯德基：網上點餐 - $130免運費 | 堂食、外賣免排隊 " />
+    <meta name="description" content="用全新KFC APP，想食乜一撳就得！每月超筍優惠等你拎，立即登記成為會員。KFC更不時推出期間限定美食，萬勿錯過。$130免運費，外送服務至晚上11點。門店自取無最低消費。" />
+    <meta name="keywords" content="KFC, 肯德基, 快脆送, KFC APP, KFC HK, 外賣, 外送, 免運費, 門店自取, 快脆拎, 到會, 派對美食" />
+    <title>KFC HK</title>
+    <link rel="icon" type="image/x-icon" href="/assets/img/kfc-logo-v2.png" />
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="assets/css/swiper-bundle.min.css" rel="stylesheet" />
+    <link href="assets/css/style.css" rel="stylesheet" />
+    <link href="assets/css/responsive.css" rel="stylesheet" />
+
+    <!-- Google Tag Manager -->
+    <script>
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-WGRX8W6R');</script>
+    <!-- End Google Tag Manager -->
+
+    <style>
+        a, .feature-image, .swiper-slide
+        {
+            cursor: pointer;
+        }
+
+        .sc-launcher-container
+        {
+            display: none !important;
+        }
+
+        .bigIcon
+        {
+            padding: 8px !important;
+            cursor: pointer;
+        }
+
+        .py-3
+        {
+            padding-bottom: 4rem !important;
+        }
+
+        .orderNow
+        {
+            margin-left: 10px;
+        }
+
+        .marginTop30px
+        {
+            margin-top: 30px;
+        }
+
+        .bgSourceImg
+        {
+            background-image: url("assets/img/202505_KFC_C&C_Corp-Site-Banner_1250x625.png");
+        }
+
+        .colorWhite
+        {
+            color: white;
+        }
+
+        .width2rem
+        {
+            width: 2rem;
+        }
+
+        .displayNone
+        {
+            display: none;
+        }
+
+        .py-5
+        {
+            padding-top: 0rem !important;
+        }
+
+        .dropdown .dropdown-menu
+        {
+            display: none;
+        }
+
+        .dropdown:hover .dropdown-menu
+        {
+            display: block;
+            width: 200px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WGRX8W6R" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <!-- FULL WIDTH AREA START -->
+
+    <button type="button" class="backdrop-area position-fixed start-0 top-0 w-100 h-100 border-0"></button>
+    <div class="fullwidth-menu-area position-fixed start-0 top-0 h-100 bg-pink-dark">
+        <div class="fullwidth-menu-actions d-flex align-items-center justify-content-between">
+            <button class="header-menu-close-button bg-transparent border-0">
+                <img src="assets/img/icon-return.svg" alt="return" />
+            </button>
+            <div class="top-bar-language-switch d-flex bg-white overflow-hidden radius-8 ms-5">
+                <a href="#" onclick="redirectTo('')" class="fw-semibold fs-13 lh-17 px-2 py-1 border-0 bg-white active">中文</a>
+                <a href="#" onclick="redirectTo('-en')" class="fw-semibold fs-13 lh-17 px-2 py-1 border-0 bg-white">EN</a>
+            </div>
+        </div>
+        <div class="fullwidth-menu-list">
+            <ul class="d-flex flex-column" id="mobileMenu">
+                <li class="active">
+                    <a href="#" onclick="redirectTo('')" class="d-inline-block fw-semibold fs-15 lh-20 text-black text-hover-red hover position-relative">
+                        <span class="text">主頁</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <div class="top-bar-social-links d-flex align-items-center">
+            <a href="https://www.facebook.com/kfchk" target="_blank" rel="noopener noreferrer" class="d-inline-flex">
+                <img src="assets/img/icon-facebook.svg" alt="facebook" />
+            </a>
+            <a href="https://www.instagram.com/kfchk/?hl=zh-hk" target="_blank" rel="noopener noreferrer" class="d-inline-flex">
+                <img src="assets/img/icon-instagram.svg" alt="instagram" />
+            </a>
+            <a href="https://www.youtube.com/user/KFCHongKong" target="_blank" rel="noopener noreferrer" class="d-inline-flex">
+                <img src="assets/img/icon-youtube.svg" alt="youtube" />
+            </a>
+        </div>
+    </div>
+    <div class="top-bar-area bg-white-gray py-2 d-xs-none">
+        <div class="container">
+            <div class="row justify-content-end align-items-center">
+                <div class="col-lg-12 text-end">
+                    <div class="top-bar-options d-flex justify-content-end">
+                        <div class="top-bar-links d-flex align-items-center">
+                            <div class="d-flex align-items-center" id="topbarMenu">
+                            </div>
+                        </div>
+                        <div class="top-bar-social-links d-flex align-items-center ms-3">
+                            <a href="https://www.facebook.com/kfchk" target="_blank" rel="noopener noreferrer" class="d-inline-flex">
+                                <img src="assets/img/icon-facebook.svg" alt="facebook" />
+                            </a>
+                            <a href="https://www.instagram.com/kfchk/?hl=zh-hk" target="_blank" rel="noopener noreferrer" class="d-inline-flex">
+                                <img src="assets/img/icon-instagram.svg" alt="instagram" />
+                            </a>
+                            <a href="https://www.youtube.com/user/KFCHongKong" target="_blank" rel="noopener noreferrer" class="d-inline-flex">
+                                <img src="assets/img/icon-youtube.svg" alt="youtube" />
+                            </a>
+                        </div>
+                        <div class="top-bar-language-switch d-flex bg-white overflow-hidden radius-8 ms-5">
+                            <a href="#" onclick="redirectTo('')" class="fw-semibold fs-13 lh-17 px-2 py-1 border-0 bg-white active">中文</a>
+                            <a href="#" onclick="redirectTo('-en')" class="fw-semibold fs-13 lh-17 px-2 py-1 border-0 bg-white">EN</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="header-area bg-white position-relative">
+        <div class="container">
+            <div class="row gx-1 align-items-end">
+                <div class="col-4 d-none d-xs-flex">
+                    <button class="header-menu-button bg-white border-0">
+                        <img src="assets/img/icon-menu.svg" alt="menu" />
+                    </button>
+                </div>
+                <div class="col-4 col-lg-1 text-center text-lg-start">
+                    <div class="header-logo d-inline-flex">
+                        <a href="#" onclick="redirectTo('')" class="d-iline-flex">
+                            <img src="assets/img/kfc-logo-v2.svg" alt="kfc" />
+                        </a>
+                    </div>
+                </div>
+                <div class="col-6 order-1 d-xs-none">
+                    <div class="header-main-menu">
+                        <ul class="d-flex align-items-center" id="mainMenu">
+                            <li>
+                                <a href="#" onclick="redirectTo('')" class="d-block fw-semibold fs-13 lh-17 text-gray-dark text-selected-red hover position-relative">
+                                    <span class="text">主頁</span>
+                                    <span class="three-dots"></span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-5 order-2">
+                    <div class="delivery-popup-button bg-red border-0 radius-10 d-inline-flex align-items-center text-white fw-semibold fs-15 lh-20 d-sm-flex">
+                        <span class="icon">
+                            <img src="assets/img/icon-scooter.svg" alt />
+                        </span>
+                        <button type="button" class="btn bg-red hover border-0 radius-10 d-inline-flex align-items-center text-white fw-semibold fs-15 lh-20 d-sm-flex" onclick="toOrderPage('https://ordering.kfchk.com/home?lang=tc')">
+                            <span class="text">立即落單(香港)</span>
+                            <span class="icon2"></span>
+                        </button>
+                        <button type="button" class="btn bg-red hover border-0 radius-10 d-inline-flex align-items-center text-white fw-semibold fs-15 lh-20 d-sm-flex" onclick="toOrderPage('https://ordering.kfchk.com/home?lang=tc')">
+                            <span class="text">立即落單(澳門)</span>
+                            <span class="icon2"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="page-area">
+        <div class="hero-area">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="hero-banner overflow-hidden position-relative">
+                            <div class="hero-banner__slider swiper-container">
+                                <div>
+                                    <div class="swiper-slide">
+                                        <div class="single-hero-banner">
+                                            <img id2="hero-area-image" id="imgMainBanner" src="" alt="" style="min-height:150px" class="w-100" />
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="swiper-pagination"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="features-area">
+            <div class="container">
+                <div class="row gx-2">
+                    <div class="col-sm-4">
+                        <div class="feature-image">
+                            <img id="imgSubBanner1" src="" alt="" title="" class="w-100" style="min-height:150px" />
+                        </div>
+                    </div>
+                    <div class="col-sm-4">
+                        <div class="feature-image">
+                            <img id="imgSubBanner2" src="" alt="" title="" class="w-100" style="min-height:150px" />
+                        </div>
+                    </div>
+                    <div class="col-sm-4">
+                        <div class="feature-image">
+                            <img id="imgSubBanner3" src="" alt="" title="" class="w-100" style="min-height:150px" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="download-app-area">
+            <div class="container bg-red marginTop30px" style="background-color:#E4002B">
+                <div class="download-app-container bgSourceImg">
+                    <div class="row justify-content-end">
+                        <div class="col-sm-6 text-center">
+                            <div class="download-app-content d-inline-flex flex-column justify-content-center align-items-center">
+                                <h3 class="download-app-title fw-bold fs-24 lh-32 d-inline-flex flex-column justify-content-center align-items-center">
+                                    <span class="d-inline-flex text-white">
+                                        全新KFC APP已經推出，登記成為<br />
+                                        會員可享最新優惠！
+                                    </span>
+                                    <span class="d-inline-flex text-white">立即下載喇！</span>
+                                </h3>
+                                <div class="download-app-qr-area bg-white d-inline-flex flex-column">
+                                    <div class="download-app-qr-code">
+                                        <img src="assets/img/KFC-app.svg" alt="qrcode" />
+                                    </div>
+                                    <a href="#" onclick="toAppStore()" class="download-app-button bg-red hover border-0 radius-10 d-inline-flex align-items-center justify-content-center text-white fw-semibold fs-15 lh-20" target="_blank" rel="noopener noreferrer">
+                                        <span class="icon">
+                                            <img src="assets/img/icon-download.svg" alt />
+                                        </span>
+                                        <span class="text">下載 KFC APP</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="download-app-image d-none">
+                <img src="assets/img/202505_bg-source-img-mobile_625x625px.png" alt="kfc-bowl" class="w-100" />
+            </div>
+        </div>
+        <div class="footer-area py-3">
+            <div class="container">
+                <div class="row align-items-end">
+                    <div class="col-sm-8">
+                        <div class="footer-links-area d-flex align-items-center">
+                            <a href="#" onclick="toAppStore()" target="_blank" rel="noopener noreferrer" class="download-app-button bg-red hover border-0 radius-10 d-inline-flex align-items-center justify-content-center text-white fw-semibold fs-15 lh-20">
+                                <span class="icon">
+                                    <img src="assets/img/icon-download.svg" alt />
+                                </span>
+                                <span class="text">下載 KFC APP</span>
+                            </a>
+                            <a href="mailto:customerservice@jrghk.com" class="footer-link d-inline-flex align-items-center">
+                                <span class="icon d-flex align-items-center justify-content-center bigIcon">
+                                    <img src="assets/img/icon-email.svg" alt="email" />
+                                </span>
+                                <span class="text fs-15 lh-25">聯絡我們</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-sm-4 text-center text-sm-end">
+                        <div class="caring-company-logo d-inline-flex">
+                            <a href="#" onclick="redirectTo('')" class="d-iline-flex">
+                                <img src="assets/img/logo-caring-company.svg" alt="caring-company" />
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="copyright-area bg-white-gray py-1">
+            <div class="container">
+                <div class="row justify-content-end align-items-center">
+                    <div class="col-lg-12 text-center">
+                        <div class="copyright-text fs-15 lh-25">
+                            Copyright
+                            <span id="spanYear">2020</span> KFCHK. All rights reserved.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="cookie-area py-5 position-fixed start-0 bottom-0 w-100">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-10 text-center">
+                        <div class="cookie-text position-relative px-4 fw-semibold fs-15 lh-20">
+                            <span id="spanTest">
+                                我們會使用Cookies來改善您的網站體驗。如果您繼續瀏覽我們的網站，即表示你同意 Cookies 的使用。
+                                <a class="colorWhite" href="https://azapp-kfcmisc-prd-001.azurewebsites.net/page/tc/PrivacyPolicy" target="_blank">點擊此處查看我們的政策</a>。
+                            </span>
+                            <button type="button" class="cookie-close-button bg-transparent border-0 position-absolute top-0 end-0">
+                                <img src="assets/img/icon-close.svg" alt="close" />
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade overflow-hidden" id="delivery-modal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="delivery-modalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content bg-transparent border-0">
+                <div class="modal-header p-0 border-0">
+                    <button type="button" class="btn-close" aria-label="Close">
+                        <img src="assets/img/icon-close-black.svg" alt="close" />
+                    </button>
+                </div>
+                <div class="modal-body p-0">
+                    <div class="delivery-popup position-relative h-100">
+                        <div class="delivery-image position-absolute w-100 h-100">
+                            <img src="assets/img/popup-desktop.png" alt="delivery-popup-bg" />
+                            <div class="delivery-modal-link position-absolute d-inline-block fs-32 lh-40 fw-semibold text-white">
+                                <span class="d-flex align-items-center">
+                                    <span class="text">立即落單</span>
+                                    <span class="icon d-flex ms-1">
+                                        <img src="assets/img/icon-right-arrow.svg" alt="icon-right-arrow" class="width2rem" />
+                                    </span>
+                                </span>
+                                <span class="d-flex">
+                                    <span class="text">Order Now</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="website-frame-wrapper position-relative">
+                        <div id="divIframe" class="website-frame position-relative h-100">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <button type="button" id="btnOrder" class="displayNone" data-bs-toggle="modal" data-bs-target="#delivery-modal">
+        <span class="text">立即落單</span>
+        <span class="three-dots"></span>
+    </button>
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <script src="assets/js/TweenMax.min.js"></script>
+    <script src="assets/js/main.js"></script>
+	<script src="assets/js/menu.js"></script>
+	<script src="assets/js/topbar.js"></script>
+    <script src="assets/js/banner.js"></script>
+    <script type="text/javascript">
+        var orderPageUrl = "";
+        var shopPageUrl = "";
+		var toPageUrl = "";
+
+        $().ready(function () {
+			GetMainMenu('mainMenu','TC','');
+			GetMobileMenu('mobileMenu','TC','');
+			initTopbar('TC');
+			baseInit('TC');
+            LoadBanner('TC');
+        });
+    </script>
+
+</body>
+
+</html>

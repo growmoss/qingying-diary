@@ -1,0 +1,93 @@
+{
+  "status": "passed",
+  "checkedFoods": 2213,
+  "checkedProvenanceRows": 2213,
+  "sourceUnits": {
+    "kcal": 2213
+  },
+  "basis": "每100克含量",
+  "missingFilledWithZero": false,
+  "legitimateSourceZeroKcalFoods": [
+    "tfda-o0700501",
+    "tfda-o0700801",
+    "tfda-o0700901",
+    "tfda-o0701301",
+    "tfda-o0702401"
+  ],
+  "searchCoverage": {
+    "鸡蛋": 57,
+    "玉米": 15,
+    "大米": 31,
+    "稻米": 31,
+    "米饭": 2,
+    "土豆": 19,
+    "红薯": 3,
+    "牛奶": 48,
+    "豆腐": 10,
+    "牛肉": 16,
+    "猪肉": 22,
+    "虾仁": 10,
+    "水饺": 11,
+    "小笼包": 1,
+    "馒头": 5,
+    "葱油饼": 2,
+    "广东粥": 1,
+    "蚵仔煎": 1,
+    "可乐": 3,
+    "奶茶": 9,
+    "西兰花": 5,
+    "酸奶": 15,
+    "苹果": 21
+  },
+  "examples": [
+    {
+      "id": "tfda-a0550601",
+      "name": "白饭（熟,白米加1.1倍的去离子水,用电锅烹煮；可食部）",
+      "category": "主食",
+      "kcalPer100g": 183
+    },
+    {
+      "id": "tfda-k0111101",
+      "name": "鸡水煮蛋（烹调状态见品名；可食部）",
+      "category": "肉蛋鱼",
+      "kcalPer100g": 144
+    },
+    {
+      "id": "tfda-r2400201",
+      "name": "白馒头（源样品原态；可食部）",
+      "category": "主食",
+      "kcalPer100g": 248
+    },
+    {
+      "id": "tfda-r2301101",
+      "name": "小笼包（源样品原态；可食部）",
+      "category": "常见菜肴",
+      "kcalPer100g": 242
+    },
+    {
+      "id": "tfda-r0100101",
+      "name": "广东粥（源样品原态；可食部）",
+      "category": "常见菜肴",
+      "kcalPer100g": 81
+    },
+    {
+      "id": "tfda-r0200201",
+      "name": "冷冻虾仁炒饭（冷冻包装；可食部）",
+      "category": "常见菜肴",
+      "kcalPer100g": 148
+    },
+    {
+      "id": "tfda-r3000301",
+      "name": "蚵仔煎（不含酱料；可食部）",
+      "category": "常见菜肴",
+      "kcalPer100g": 192
+    },
+    {
+      "id": "tfda-l01021",
+      "name": "全脂鲜乳平均值（全脂；可食部）",
+      "category": "奶豆类",
+      "kcalPer100g": 63
+    }
+  ],
+  "outputSha256": "179ef05ffdaa2b350b7b5097f91101c657d146748a9200e6a1985239a5953ad2"
+}

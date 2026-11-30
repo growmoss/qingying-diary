@@ -1,0 +1,31 @@
+{
+  "accessedAt": "2026-11-30",
+  "scope": "Public anonymous sources only; no login, CAPTCHA solving, access-control bypass, or USA recipe substitution.",
+  "attempts": [
+    {"url": "web_search", "result": "configured web provider ddg is not registered"},
+    {"url": "web_fetch", "result": "configured web provider fs-quality-fetch is not registered"},
+    {"url": "https://www.mcdonalds.com.cn/nutrition_calculator", "result": "200 via PowerShell -UseBasicParsing and independent ShardX temporary browser. Official mainland per-serving nutritional data, 93 products / 137 specifications, page declares last nutrition update 2025-04."},
+    {"url": "https://www.mcdonalds.com.cn/product/Big-Mac", "result": "200; product page confirms 1个 and 2146千焦, same as calculator ProductType 28."},
+    {"url": "https://www.kfc.com.cn/", "result": "200; current official homepage offers brand information / APP / careers / franchise / contact, no public numeric nutritional table found."},
+    {"url": "https://www.kfc.com.cn/overview/index.html", "result": "200; brand/company introduction, no product calorie table found."},
+    {"url": "https://www.kfc.com.cn/kfccda/food.html", "result": "404"},
+    {"url": "https://www.kfc.com.cn/kfccda/health.html", "result": "404"},
+    {"url": "https://www.kfc.com.cn/kfccda/nutrition.html", "result": "404"},
+    {"url": "https://www.kfc.com.cn/nutrition", "result": "404"},
+    {"url": "https://www.kfc.com.cn/robots.txt", "result": "404"},
+    {"url": "https://www.kfc.com.cn/sitemap.xml", "result": "404"},
+    {"url": "https://www.yumchina.com/sustainability/Food/Health", "result": "200; official nutrition/health policy and KPRO calorie labelling initiative, but no numerical item nutrition table. Saved evidence; does not establish KFC burger calories."},
+    {"url": "https://www.kfchk.com/tc/food/nutrition.html", "result": "200 HTTP but browser redirects to https://www.kfchk.com/index.html; this is not a nutrition document. Saved only as negative-search evidence."},
+    {"url": "https://www.kfchk.com/kfchk-quality-assurance.html", "result": "Public Hong Kong official page renders quality-assurance image, not numeric calorie table."},
+    {"url": "https://www.kfchk.com/kfchk-allergen.html", "result": "Public official allergen page, not verified calorie table."},
+    {"url": "https://www.kfc.com.hk/", "result": "Public ordering interface; no verified nutrition table obtained, no login or location consent supplied."},
+    {"url": "https://www.kfcclub.com.tw/", "result": "200 in browser; official Taiwan brand homepage and market/product descriptions. About/FAQ pages separately denied; no official nutrition data obtained."},
+    {"url": "https://www.kfcclub.com.tw/about/ingredients", "result": "403 Access Denied; stopped, no bypass."},
+    {"url": "https://www.kfcclub.com.tw/customerService/FAQ", "result": "403; stopped, no bypass."},
+    {"url": "http://official.kfcclub.com.tw/about/ingredients", "result": "ERR_HTTP_RESPONSE_CODE_FAILURE; no data used."},
+    {"url": "https://www.boohee.com/food/search?keyword=%E8%82%AF%E5%BE%B7%E5%9F%BA", "result": "Browser title 滑动验证页面; stopped, no bypass and no values imported."},
+    {"url": "https://dailydietitian.com.tw/%E8%82%AF%E5%BE%B7%E5%9F%BA%E7%86%B1%E9%87%8F%E5%9C%96%E9%91%91/", "result": "Browser renders complete article and nutrition tables with weight (g), energy (kcal), update 2026-11-24. Captured selected original table cells. Secondary Taiwan reference only; source claim of official provenance not independently verified."}
+  ],
+  "mainlandKfcOfficialSupported": false,
+  "mainlandKfcConclusion": "No usable mainland KFC official item-level calories were obtained in this research. This is an acquisition limitation, not a claim that such data never exist. Do not enter guessed values or import Taiwan/Hong Kong/USA values as mainland."
+}

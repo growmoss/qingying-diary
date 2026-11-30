@@ -1,0 +1,108 @@
+{
+  "sourceName": "衛生福利部食品藥物管理署：食品營養成分資料集",
+  "datasetUrl": "https://data.gov.tw/dataset/8543",
+  "downloadUrl": "https://data.fda.gov.tw/data/opendata/export/20/json",
+  "legacyDownloadUrl": "https://data.fda.gov.tw/opendata/exportDataList.do?method=ExportData&InfoId=20&logType=5",
+  "accessedAt": "2026-11-30",
+  "licenseName": "政府資料開放授權條款-第1版",
+  "licenseUrl": "https://data.gov.tw/license",
+  "metadataUpdatedAt": "2026-10-05 08:34",
+  "metadataDateIsNotFoodSamplingDate": true,
+  "input": {
+    "path": "data-sources/base/tfda-food-nutrients-2026-11-30.json.zip",
+    "bytes": 4587490,
+    "sha256": "755d2f0e4a7c1fe80ac0636863117e376773c9342cfd68e7b05e67d81e3c6064",
+    "member": "20_5.json",
+    "memberBytes": 129859413,
+    "memberSha256": "f85d7aaaca361fb0d3188e7d38918ac72030634145f9246a3472bbb2c58b1366",
+    "nutrientRows": 230152,
+    "energyRows": 2213
+  },
+  "conversion": {
+    "method": "OpenCC t2s / opencc-python-reimplemented 0.1.7",
+    "cachePath": "data-sources/base/tfda-zh-hans.json",
+    "cacheSha256": "7ca869a9ec29d7c49f9094a7e283637bf5e2ab6328f736bc81c3cf79fb376534",
+    "cacheEntries": 4057
+  },
+  "output": {
+    "path": "src/data/base-foods.json",
+    "bytes": 3341779,
+    "sha256": "179ef05ffdaa2b350b7b5097f91101c657d146748a9200e6a1985239a5953ad2",
+    "foods": 2213,
+    "categories": {
+      "主食": 170,
+      "肉蛋鱼": 568,
+      "奶豆类": 154,
+      "蔬菜": 388,
+      "水果": 242,
+      "零食饮品": 272,
+      "调味油脂": 206,
+      "常见菜肴": 213
+    },
+    "maximumNameLength": 36,
+    "minKcalPer100g": 0,
+    "maxKcalPer100g": 899
+  },
+  "sourceCategories": {
+    "魚貝類": 336,
+    "澱粉類": 49,
+    "蛋類": 71,
+    "加工調理食品及其他類": 316,
+    "乳品類": 83,
+    "油脂類": 43,
+    "糖類": 12,
+    "糕餅點心類": 116,
+    "飲料類": 72,
+    "調味料及香辛料類": 151,
+    "堅果及種子類": 40,
+    "穀物類": 89,
+    "水果類": 242,
+    "肉類": 161,
+    "藻類": 22,
+    "蔬菜類": 309,
+    "豆類": 44,
+    "菇類": 57
+  },
+  "sourceEnergyUnits": {
+    "kcal": 2213
+  },
+  "sourceKcalAnalysisItems": [
+    "修正熱量",
+    "熱量"
+  ],
+  "selectedAnalysisItem": "熱量",
+  "evidenceFiles": [
+    {
+      "path": "data-sources/base/tfda-dataset-8543.html",
+      "bytes": 537003,
+      "sha256": "39bb20e0efe601da625f218ce12b638d2c02405b18b2027f6083203cdf03d24f"
+    },
+    {
+      "path": "data-sources/base/tfda-open-data-license.html",
+      "bytes": 484470,
+      "sha256": "279e8fb22564f4152cc62be355b22cd5bfed503b7b9876b3eca50e14bfd33875"
+    },
+    {
+      "path": "data-sources/base/opencc_python_reimplemented-0.1.7-py2.py3-none-any.whl",
+      "bytes": 481813,
+      "sha256": "41b3b92943c7bed291f448e9c7fad4b577c8c2eae30fcfe5a74edf8818493aa6"
+    }
+  ],
+  "skipped": [],
+  "trace": {
+    "path": "data-sources/base/provenance.json",
+    "sha256": "4babf3f3a4acae770aef40d8fa8e26c588c1450f280bca69d1f6d0ea4d96cabf"
+  },
+  "validation": {
+    "everyIdAndEnergyReconciled": true,
+    "reconciledRows": 2213,
+    "uniqueIds": true,
+    "basis": "每100克含量",
+    "missingConvertedToZero": 0,
+    "kJConversions": 0,
+    "per100mlImportedAsPer100g": 0,
+    "sourcePortionsUsed": false,
+    "originalNamePreserved": true,
+    "httpsSourceUrls": true
+  }
+}

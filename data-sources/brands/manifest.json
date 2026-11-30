@@ -1,0 +1,47 @@
+{
+  "accessedAt": "2026-11-30",
+  "mainlandKfcOfficialSupported": false,
+  "totalEntries": 152,
+  "countsByBrandRegionSource": {
+    "麦当劳 / 中国大陆 / brand-official": 126,
+    "肯德基 / 中国台湾 / secondary": 26
+  },
+  "mcdRawProducts": 93,
+  "mcdRawSpecifications": 137,
+  "mcdImportedSpecifications": 126,
+  "mcdExcludedSpecifications": 11,
+  "mcdCategoryCounts": {
+    "汉堡和卷": 13,
+    "饮品": 22,
+    "小食": 12,
+    "甜品": 9,
+    "早餐": 16,
+    "开心乐园餐": 2,
+    "McCafé 饮品及其他": 52
+  },
+  "mcdAllEnergyValuesPresentAndNumeric": true,
+  "mcdExplicitZeroEnergySpecifications": [
+    "mcd-cn-p53-t82",
+    "mcd-cn-p53-t83",
+    "mcd-cn-p53-t84",
+    "mcd-cn-p63-t81",
+    "mcd-cn-p129-t71"
+  ],
+  "mcdWeightDecision": "nutrition[0] is NOT imported: no verified public grams unit mapping",
+  "evidenceSha256": {
+    "data-sources/brands/browser-extraction.js": "718f3c2387ca5c64e7fb54223fa2b64942e040b966875f05cbd6184fea486a29",
+    "data-sources/brands/kfc-cn-home.html": "525dcd7625dfb2dd85e5ed8c95be851d035913f71ad1f09979b24b4b8208ea8f",
+    "data-sources/brands/kfc-cn-overview.html": "e99cd0683dcfae99377255b7905b8910cfaa477b6f74762b1c724da730255bf7",
+    "data-sources/brands/kfc-hk-nutrition.html": "81f91957c44c7450a7f2d97233081a7aebb090545bf1fc9a3d80040eaac6f6a0",
+    "data-sources/brands/kfc-tw-dailydietitian-extract.json": "ef60abd118db7844b16ba8a2cfcbb05f4cce3412d1e36262db598d07f47a4b63",
+    "data-sources/brands/kfc-tw-energy-audit.json": "23eadd47be4f78b56454e4657b15aaee2a0734e5061ba7edcee940931cd6963c",
+    "data-sources/brands/mcd-cn-bigmac.html": "b37103eb9be08f87aa62dbe6299c2d0e1dba3517bcae2db9675865d4f972c5d3",
+    "data-sources/brands/mcd-cn-calculator.html": "60f2292e42300025a389f79c7920558d0460fc6671d9778a9cbf111d64f7c247",
+    "data-sources/brands/mcd-cn-energy-audit.json": "7032a98a6e78a07e40a1b74f0ded8ba6cce4a6465766bf1955e8dd1990952f97",
+    "data-sources/brands/mcd-cn-raw.json": "c5df93cac6db5b677b56f42c517eef193ed9e97f0f4ed5db16b46889ac0b4886",
+    "data-sources/brands/research-log.json": "4606516cd59273aa90f157e04acff841db99aae10cbf14ccf32414a7cfa9e3c4",
+    "data-sources/brands/yum-cn-health.html": "967a77f6c4001142422807f0e808e5d5909ca142ce71e525fc69a9f8a3e15485"
+  },
+  "outputSha256": "94d9824d49402565ab9a4c3ed3538a6d0360094db395559f5fd295f5edadb22d",
+  "scriptSha256": "503f329849b9ff84f2f79e113eaa82a6bdd7be15c419d14bc4c51066aeff061f"
+}

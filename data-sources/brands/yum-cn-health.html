@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta name="viewport" content="maximum-scale=1.0,minimum-scale=1.0,user-scalable=0,width=device-width,initial-scale=1.0" />
+    <meta name="keywords" content="营养与健康">
+    <meta name="description" content="营养与健康">
+    <title>营养与健康</title>
+    <link rel="shortcut icon" href="/sustainability/images/ico.png" type="image/x-icon">
+
+    <!-- jquery -->
+    <script src="/sustainability/lib/jquery.min.js"></script>
+    <!-- swiper -->
+    <link rel="stylesheet" href="/sustainability/lib/swiper/swiper-bundle.min.css" />
+    <script src="/sustainability/lib/swiper/swiper-bundle.min.js"></script>
+    <!-- 公共css -->
+    <link rel="stylesheet" href="/sustainability/css/common.css" />
+    <link rel="stylesheet" href="/sustainability/css/common.lang.css" />
+    <!-- 提供了一些界面渲染的函数 -->
+    <script src="/sustainability/js/ui.js"></script>
+    <!-- 多语言 -->
+
+    <script>
+        // section-0的banner图加载完成时，设置进度条的位置保证用户能够看得见
+        function onSection0BannerImgLoad(_this) {
+          if (_this.height > window.innerHeight) {
+            $(".section-0 .toolbar").css(
+              "bottom",
+              `${_this.height - window.innerHeight}px`
+            );
+          } else {
+            $(".section-0 .toolbar").css("bottom", "0");
+          }
+        }
+    </script>
+</head>
+<body>
+    <!-- 公共header部分 -->
+
+    <script>
+        //function changelg() {
+        //    var href = window.location.href;
+        //    if (href.indexOf("lansum") > -1) {
+        //        window.location.href = href.replace("lansum.cn", "lansum.cn/en");
+        //    } 
+        //    else if (href.indexOf("yumchina") > -1) {
+        //        window.location.href = href.replace("yumchina.com", "yumchina.com/en");
+        //    }
+
+        //}
+        //function changelg1() {
+        //    debugger
+        //    var href = window.location.href;
+        //    if (href.indexOf("lansum") > -1) {
+        //        window.location.href = href.replace("lansum.cn", "lansum.cn/fn");
+        //    } 
+        //    else if (href.indexOf("yumchina") > -1) {
+        //        window.location.href = href.replace("yumchina.com", "yumchina.com/fn");
+        //    }
+
+        //}
+        function changelg() {
+            var href = window.location.href;
+            if (href.indexOf("lansum") > -1) {
+                window.location.href = href.replace("lansum.cn", "lansum.cn/en");
+            } 
+            else if (href.indexOf("yumchina") > -1) {
+                window.location.href = href.replace("yumchina.com/sustainability", "yumchina.com/sustainability/en");
+            }
+
+        }
+        function changelg1() {
+            debugger
+            var href = window.location.href;
+            if (href.indexOf("lansum") > -1) {
+                window.location.href = href.replace("lansum.cn", "lansum.cn/fn");
+            } 
+            else if (href.indexOf("yumchina") > -1) {
+                window.location.href = href.replace("yumchina.com/sustainability", "yumchina.com/sustainability/fn");
+            }
+
+        }
+    </script>
+    <header class="page-header">
+        <div class="max-w-1560">
+            <div class="header-content">
+                <h1>
+                    <a href="/sustainability/home/Index"><img src="../images/Logo.png" alt="logo" class="top-logo" /></a>
+                </h1>
+                <div class="header-top">
+                    <nav class="header-top-nav">
+                        <a href="http://www.yumchina.com/"
+                           class="china-website"
+                           target="_blank">
+                            <img src="../images/top-arrow-right.png" />
+                            <div>
+                                <span class="bold-fill">百胜中国官网</span>
+                                <span>百胜中国官网</span>
+                            </div>
+                        </a>
+                        <a href="https://ir.yumchina.com/"
+                           class="investor-relations"
+                           target="_blank">
+                            投资者关系
+                        </a>
+                        <div class="lang">
+                            <a href="#" onclick="changelg1() " class="lang-item">繁</a>
+                            <span class="lang-item">/</span>
+                            <a href="#" onclick="changelg() " class="lang-item english">English</a>
+                        </div>
+                    </nav>
+                </div>
+                <div class="header-main">
+                    <nav class="main-nav">
+                        <div class="main-nav-item">
+                            <a class="link-text-wrap" href="/sustainability/home/Index" data-module="home">
+                                <div>
+                                    <span class="bold-fill">首页</span>
+                                    <span>首页</span>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="main-nav-item">
+                            <a class="link-text-wrap" href="/sustainability/Food/Index" data-module="Food">
+                                <div>
+                                    <span class="bold-fill">以食为天</span>
+                                    <span>以食为天</span>
+                                </div>
+                                <img src="../images/top-nav-arrow-down.png" />
+                            </a>
+                            <div class="sub-menu Food">
+                                <a href="/sustainability/Food/Safety" data-module="Safety">
+                                    <div class="bold-fill">食品安全与质量</div>
+                                    <div>食品安全与质量</div>
+                                </a>
+                                <a href="/sustainability/Food/Health" data-module="Health">
+                                    <div class="bold-fill">营养与健康</div>
+                                    <div>营养与健康</div>
+                                </a>
+                                <a href="/sustainability/Food/AnimalWelfare" data-module="Animal">
+                                    <div class="bold-fill">动物福利</div>
+                                    <div>动物福利</div>
+                                </a>
+                                <a href="/sustainability/Food/IndustryProgress" data-module="Industry">
+                                    <div class="bold-fill">
+                                        行业共进
+                                    </div>
+                                    <div>
+                                        行业共进
+                                    </div>
+                                </a> 
+                            </div>
+                        </div>
+                        <div class="main-nav-item">
+                            <a class="link-text-wrap" href="/sustainability/Environment/Index" data-module="Environment">
+                                <div>
+                                    <span class="bold-fill">以绿为源</span>
+                                    <span>以绿为源</span>
+                                </div>
+                                <img src="../images/top-nav-arrow-down.png" />
+                            </a>
+                            <div class="sub-menu Environment">
+                                <a data-module="Climate" href="/sustainability/Environment/Climate">
+                                    <div class="bold-fill">气候行动</div>
+                                    <div>气候行动</div>
+                                </a>
+                                <a data-module="Env" href="/sustainability/Environment/Supplychain">
+                                    <div class="bold-fill">保护自然生态</div>
+                                    <div>保护自然生态</div>
+                                </a>
+                                <a data-module="Loop" href="/sustainability/Environment/Circular">
+                                    <div class="bold-fill">循环经济</div>
+                                    <div>循环经济</div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="main-nav-item">
+                            <a class="link-text-wrap" href="/sustainability/People/Index" data-module="People">
+                                <div>
+                                    <span class="bold-fill">以人为本</span>
+                                    <span>以人为本</span>
+                                </div>
+                                <img src="../images/top-nav-arrow-down.png" />
+                            </a>
+                            <div class="sub-menu people">
+                                <a data-module="Idea" href="/sustainability/People/Workforce">
+                                    <div class="bold-fill">以人为本</div>
+                                    <div>以人为本</div>
+                                </a>
+                                <a data-module="Client" href="/sustainability/People/Customer">
+                                    <div class="bold-fill">为客疯狂</div>
+                                    <div>为客疯狂</div>
+                                </a>
+                                <a data-module="Supplier" href="/sustainability/People/Supplier">
+                                    <div class="bold-fill">负责任采购</div>
+                                    <div>负责任采购</div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="main-nav-item">
+                            <a class="link-text-wrap" href="/sustainability/Community/Index" data-module="Community">
+                                <div>
+                                    <span class="bold-fill">以爱为先</span>
+                                    <span>以爱为先</span>
+                                </div>
+                                <img src="../images/top-nav-arrow-down.png" />
+                            </a>
+                            <div class="sub-menu love">
+                                <a href="/sustainability/Community/One" data-module="One">
+                                    <div class="bold-fill">捐一元</div>
+                                    <div>捐一元</div>
+                                </a>
+                                <a href="/sustainability/Community/All_project#community" data-module="SubCommunity">
+                                    <div class="bold-fill">成长护航</div>
+                                    <div>成长护航</div>
+                                </a>
+                                <a href="/sustainability/Community/All_project#culture" data-module="Culture">
+                                    <div class="bold-fill"> 社区共建</div>
+                                    <div> 社区共建</div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="main-nav-item">
+                            <a class="link-text-wrap" href="/sustainability/Reports/Download" data-module="download">
+                                <div>
+                                    <span class="bold-fill">报告下载</span>
+                                    <span>报告下载</span>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="main-nav-item">
+                            <a class="link-text-wrap" href="/sustainability/Stories/News" data-module="news">
+                                <div>
+                                    <span class="bold-fill">资讯中心</span>
+                                    <span>资讯中心</span>
+                                </div>
+                            </a>
+                        </div>
+                    </nav>
+                    <div class="search-wrap">
+                        <div class="input-wrap">
+                            <input type="text"
+                                   placeholder="输入关键词搜索"
+                                   class="search-input" />
+                            <img src="../images/close.png" class="close" />
+                        </div>
+                        <button class="search-confirm">
+                            <img src="../images/search-white.png" /><span>搜索</span>
+                        </button>
+                    </div>
+                    <div class="search-btn">
+                        <img src="../images/search.png" class="search-icon" /><span>搜索</span>
+                    </div>
+                    <div class="search-cancel-wrap">
+                        <img src="../images/close.png" class="search-cancel" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- 公共header部分 -->
+    <link rel="stylesheet" href="/sustainability/css/Food/Health.css" />
+<link rel="stylesheet" href="/sustainability/css/Food/Health.lang.css" />
+
+<!-- 面包屑 -->
+<div class="crumbs crumbs-sky">
+  <div class="max-w-1560">
+    <div class="crumbs-content">
+      <h2 class="crumbs-title">营养与健康</h2>
+      <div class="crumbs-group">
+        <a href="/sustainability/home/Index">首页</a>
+        <span>></span>
+        <a href="/sustainability/Food/Index">以食为天</a>
+        <span>></span>
+        <span>营养与健康</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main>
+  <div class="section-twoimg">
+    <div class="section-title">营养健康政策及承诺</div>
+    <div class="max-w-1560">
+      <div class="section-twoimg-content">
+        <a class="project" href="/sustainability/Food/Health_Policy">
+          <img src="../images/Food/Health-1.png" />
+          <div class="text">
+            <img src="../images/Food/book-star.png" />
+            <span> 百胜中国营养健康政策 </span>
+          </div>
+        </a>
+        <a class="project" href="/sustainability/Food/Health_Promise">
+          <img src="../images/Food/Health-2.png" />
+          <div class="text">
+            <img src="../images/Food/solid-checked.png" />
+            <span> 百胜中国营养健康承诺 </span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 营养膳食多种选择 -->
+  <div class="section-0">
+    <img src="../images/round-top.png" class="round-top" />
+    <div class="bg-container">
+      <div class="section-title">多样营养选择</div>
+      <div class="max-w-1560">
+        <div class="section0-content p-text">
+          <p>
+            我们持续合理搭配丰富多样的食材，积极拓展产品品类，致力于为消费者提供更加均衡、全面的营养供给，以及更加丰富、健康、多元化的膳食选择。
+          </p>
+          <div class="point point-title">减盐减糖，健康加倍</div>
+          <p>
+                        在保持经典风味的基础上，基于科学的营养理念，我们积极开发更多丰富和多元化的产品选择。2025年，我们继续为消费者提供多款减盐、减糖产品，满足不同人群的需求和偏好。此外，我们也采用多种烹饪方式，肯德基<span class="health-menu-pct">~60%</span>、必胜客<span class="health-menu-pct">~90%</span>的全天菜单采用了烤、煮、炒、铁板烤等方式，促进膳食多样化。
+          </p>
+          <div class="health-img-row health-img-row--3">
+                        <img src="../images/Food/dyyxz1.png" style="width: 100%;" alt="" />
+          </div>
+
+          <div class="point point-title">丰富膳食，均衡发展</div>
+                    <p style="    margin-bottom: 15rem;">
+            我们持续丰富食材组合，通过引入全谷物、蔬菜水果等多种均衡健康选择，满足现代消费者对便捷健康饮食的需求。帮助顾客实现“又快又好又健康”的饮食体验。同时，我们持续推动肉、蛋、海鲜等多品类优质蛋白食材的应用，并合理搭配原料、优化烹饪工艺，在保证美味的同时，为不同人群提供所需的蛋白质。
+          </p>
+          <div class="health-rich-grid">
+
+                        <img src="../images/Food/dyyxz2.png" style="width: 100%;" alt="" />
+          </div>
+
+          <p class="health-kpro-text">
+                        肯德基旗下KPRO 肯律轻食品牌以中国烹饪协会《轻食营养配餐设计指南》为指导，依托成熟的供应链管理与质量控制体系，将指南落实于具体产品实践，在产品菜单中试行卡路里信息标注，以谷物能量碗、焖饭能量碗、帕尼尼和卷等能量轻食系列为主打，以煎烤拌为主的烹饪方式兼顾营养与口感。KPRO亦与中国烹饪协会等机构共同发布倡议，号召“严选优质食材，恪守品质管理，让消费者吃得安心；科学搭配食材，均衡膳食营养，让消费者吃得健康”，推动行业规范化发展与消费者认知提升。通过严格的品质管控和科学的营养搭配，KPRO 致力于为消费者提供安心、多样、健康的膳食选择，助力健康生活方式打造。2025年，KPRO发布“安心好品质，均衡好轻食”全新品牌主张，并推出六大安心承诺。截至2025年底，KPRO门店数量已超200家。
+          </p>
+                    <div class="health-kpro-six-wrap">
+                        <img src="../images/Food/dyyxz3.png" style="width: 100%;" alt="" />
+          </div>
+
+          <div class="point point-title">小份菜品，合理选择</div>
+          <p>
+            考虑到愈发多元化的用餐场景，以及不同消费者对营养摄入需求的差异，我们通过合理设计餐品食材搭配，在推出单人套餐的同时，也为单点菜品提供灵活的分量选择。例如，必胜客推出适合一人享用的小装披萨，黄记煌提供“一人锅”，小肥羊则打造了“一人食”回转火锅等。这些选项的提供，既满足多样化摄入需求，亦助力减少食物浪费，践行可持续餐饮理念。
+          </p>
+
+        </div>
+      </div>
+    </div>
+    <img src="../images/round-top.png" class="round-bottom" />
+  </div>
+
+  <!-- 餐饮健康科研 -->
+
+  <!-- 倡导健康生活方式 -->
+</main>
+
+<script src="/sustainability/js/Food/Health.js" defer></script>
+
+
+    <!-- 公共footer部分 -->
+   <footer class="page-footer">
+  <img src="../images/grass.png" class="grass" />
+  <div class="to-top">
+    <img src="../images/to-top.png" />
+    <div class="to-top-text">
+      <span>返回</span>
+      <span>顶部</span>
+    </div>
+  </div>
+  <div class="max-w-1560">
+    <div class="footer-content">
+      <a href="/sustainability/home/Index"><img src="../images/footer-logo.png" class="logo" /></a>
+      <nav>
+        <dl>
+          <dt>
+            <a href="/sustainability/Food/Index"><span class="nav-dot Food"></span>
+
+              <div>
+                <span class="bold-fill">以食为天</span>
+                <span>以食为天</span>
+              </div>
+            </a>
+          </dt>
+          <dd>
+            <a href="/sustainability/Food/Safety">
+              <div>
+                <span class="bold-fill">食品安全与质量</span>
+                <span>食品安全与质量</span>
+              </div>
+            </a>
+          </dd>
+          <dd>
+            <a href="/sustainability/Food/Health">
+              <div>
+                <span class="bold-fill">营养与健康</span>
+                <span>营养与健康</span>
+              </div>
+            </a>
+          </dd>
+          <dd>
+            <a href="/sustainability/Food/AnimalWelfare">
+              <div>
+                <span class="bold-fill">动物福利</span>
+                <span>动物福利</span>
+              </div>
+            </a>
+                        </dd>
+                         <dd>
+                            <a href="/sustainability/Food/IndustryProgress" data-module="Industry">
+                                <div>
+                                    <span class="bold-fill">
+                                        行业共进
+                                    </span>
+                                    <span>
+                                        行业共进
+                                    </span>
+                                </div>
+                            </a>
+                        </dd> 
+        </dl>
+        <dl>
+          <dt>
+            <a href="/sustainability/Environment/Index"><span class="nav-dot Environment"></span>
+              <div>
+                <span class="bold-fill">以绿为源</span>
+                <span>以绿为源</span>
+              </div></a>
+          </dt>
+          <dd>
+            <a href="/sustainability/Environment/Climate">
+              <div>
+                <span class="bold-fill">气候行动</span>
+                <span>气候行动</span>
+              </div>
+            </a>
+          </dd>
+          <dd>
+            <a href="/sustainability/Environment/Supplychain">
+              <div>
+                <span class="bold-fill">保护自然生态</span>
+                <span>保护自然生态</span>
+              </div>
+            </a>
+          </dd>
+          <dd>
+            <a href="/sustainability/Environment/Circular">
+              <div>
+                <span class="bold-fill">循环经济</span>
+                <span>循环经济</span>
+              </div>
+            </a>
+          </dd>
+        </dl>
+        <dl>
+          <dt>
+            <a href="/sustainability/People/Index"><span class="nav-dot people"></span>
+              <div>
+                <span class="bold-fill">以人为本</span>
+                <span>以人为本</span>
+              </div></a>
+          </dt>
+          <dd>
+            <a href="/sustainability/People/Workforce">
+              <div>
+                <span class="bold-fill">以人为本</span>
+                <span>以人为本</span>
+              </div>
+            </a>
+          </dd>
+          <dd>
+            <a href="/sustainability/People/Customer">
+              <div>
+                <span class="bold-fill">为客疯狂</span>
+                <span>为客疯狂</span>
+              </div>
+            </a>
+          </dd>
+          <dd>
+            <a href="/sustainability/People/Supplier">
+              <div>
+                <span class="bold-fill">负责任采购</span>
+                <span>负责任采购</span>
+              </div>
+            </a>
+          </dd>
+        </dl>
+        <dl>
+          <dt>
+            <a href="/sustainability/Community/Index"><span class="nav-dot love"></span>
+              <div>
+                <span class="bold-fill">以爱为先</span>
+                <span>以爱为先</span>
+              </div></a>
+          </dt>
+          <dd>
+            <a href="/sustainability/Community/One">
+              <div>
+                <span class="bold-fill">捐一元</span>
+                <span>捐一元</span>
+              </div>
+            </a>
+          </dd>
+          <dd>
+            <a href="/sustainability/Community/All_Project#community">
+              <div>
+                                    <span class="bold-fill">成长护航</span>
+                                    <span>成长护航</span>
+              </div>
+            </a>
+          </dd>
+          <dd>
+            <a href="/sustainability/Community/All_Project#culture">
+              <div>
+                                    <span class="bold-fill"> 社区共建</span>
+                <span> 社区共建</span>
+              </div>
+            </a>
+          </dd>
+        </dl>
+        <!-- 页脚导航 -->
+        <dl>
+          <dt>
+            <a href="/sustainability/Reports/Download">
+              <div>
+                <span class="bold-fill">报告下载</span>
+                <span>报告下载</span>
+              </div>
+            </a>
+          </dt>
+          <dd class="dt" style="margin-top: 83rem">
+            <a href="/sustainability/Stories/News">
+              <div>
+                <span class="bold-fill">资讯中心</span>
+                <span>资讯中心</span>
+              </div>
+            </a>
+          </dd>
+        </dl>
+        <dl>
+          <dt class="not-bold">法律条款</dt>
+          <dd class="not-bold">
+            <a
+              href="http://www.yumchina.com/legal"
+              target="_blank"
+              class="underline"
+            >
+              <div>
+                <span class="bold-fill">法律条款</span>
+                <span>法律条款</span>
+              </div>
+            </a>
+          </dd>
+          <dd class="not-bold">
+            <a
+              href="http://www.yumchina.com/statement"
+              target="_blank"
+              class="underline"
+            >
+              <div>
+                <span class="bold-fill">隐私政策</span>
+                <span>隐私政策</span>
+              </div>
+            </a>
+          </dd>
+          <dd> <a
+              href="https://www.linkedin.cn/incareer/company/yum-china"
+              target="_blank"
+              class="underline"
+            >
+            <img src="../images/in.png" alt="in" class="in" />
+            </a>
+          </dd>
+        </dl>
+      </nav>
+    </div>
+    <div class="copyright">
+      <a href="https://beian.miit.gov.cn/" target="_blank">版权所有，环胜电子商务（上海）有限公司 &nbsp;&nbsp;&nbsp; 沪ICP备17028264号-2 &nbsp;&nbsp;&nbsp; </a>  
+      <a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31010402003278" target="_blank">
+        沪公网安备
+        31010402003278 
+        号
+      </a> 
+      <a href="http://static.pizzahut.com.cn/PC/images/publick/publick.jpg" target="_blank">经营公示</a>    
+    </div>
+  </div>
+</footer>
+
+    <script src="/sustainability/js/common.js"></script>
+    <!-- 公共footer部分 -->
+</body>
+
+<script type="module">
+    //// 使用httpVueLoader
+    //var vm = new Vue({
+    //    el: "#app",
+    //    data() {
+    //        return {
+    //            activeIndex: '1',
+    //        }
+    //    },
+    //    mounted() {
+    //        // 监听路由变化
+    //        let url = location.href;
+    //        if (url.includes('/home/index')) {
+    //            this.activeIndex = '1';
+    //        } else if (url.includes('/home/Apply')) {
+    //            this.activeIndex = '4';
+    //        } else if (url.includes('/home/card')) {
+    //            this.activeIndex = -1;
+    //        } else if (url.includes('/home/about')) {
+    //            this.activeIndex = '2-1';
+    //        } else if (url.includes('/home/mycoffee')) {
+    //            this.activeIndex = '2-2';
+    //        } else if (url.includes('/home/warmfood')) {
+    //            this.activeIndex = '2-3';
+    //        } else if (url.includes('/home/mystore')) {
+    //            this.activeIndex = '2-4';
+    //        } else if (url.includes('/home/joinus')) {
+    //            this.activeIndex = '2-5';
+    //        } else if (url.includes('/home/develop')) {
+    //            this.activeIndex = '2-6';
+    //        }
+
+
+    //    },
+    //})
+</script>
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?b642162513c0876bb66eb5353612f238";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+
+</html>
+

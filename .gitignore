@@ -1,0 +1,18 @@
+node_modules/
+dist/
+.toolchain/
+.playwright-cli/
+test-results/
+playwright-report/
+*.tsbuildinfo
+android/.gradle/
+android/local.properties
+android/**/build/
+android/app/src/main/assets/public/
+artifacts/
+__pycache__/
+data-sources/base/conversion-vendor/
+
+# 个人安装包与大体积源码包：通过 GitHub Releases 分发，不进入 Git 历史
+交付/*.apk
+交付/*.zip
